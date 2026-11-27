@@ -1,5 +1,5 @@
 {
-  "work": {"author": "Шри Ауробиндо", "title": "Савитри", "subtitle": "Легенда и символ", "edition": "первое издание: часть первая — 1950, части вторая и третья — 1951, Sri Aurobindo Ashram, Пондишери"},
+  "work": {"author": "Шри Ауробиндо", "title": "Савитри", "subtitle": "Легенда и символ", "edition": "первое издание: часть первая — 1950, части вторая и третья — 1951, Sri Aurobindo Ashram, Пондишери", "translator": "Fable 5.2 от Anthropic"},
   "pdf": {"file": "pdf/savitri-ru.pdf", "source": "book1_cantos1-2_translations.pdf", "covers": "книга первая, песни первая и вторая"},
   "parts": [
     {"part": 1, "en": "Part One", "ru": "Часть первая", "year": "1950", "books": "Книги I–III"},
