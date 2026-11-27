@@ -187,8 +187,9 @@ def render_index(data, cantos, first_line):
              % (e(work["author"]), e(work["title"]), e(work["subtitle"])))
     if first_line and done:
         o.append('  <p class="epigraph"><a href="%s#v1">%s</a></p>\n' % (canto_dir(done[0]), e(first_line)))
-    o.append('  <p class="state">Русский перевод по тексту первого издания · переведено %d из %d песней</p>\n'
-             '</section>\n\n' % (len(done), len(cantos)))
+    model = ' · переводит модель %s' % e(work["translator"]) if work.get("translator") else ''
+    o.append('  <p class="state">Русский перевод по тексту первого издания%s · переведено %d из %d песней</p>\n'
+             '</section>\n\n' % (model, len(done), len(cantos)))
 
     o.append("""<section class="about">
   <p>«Савитри» — поэма Шри Ауробиндо: три части, двенадцать книг, сорок девять песней (считая эпилог), около
