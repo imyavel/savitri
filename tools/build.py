@@ -29,6 +29,9 @@ ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", 
 VARIANTS = (("white", "w", "Белый стих"), ("rhymed", "r", "Умеренно рифмованный"))
 STATUS_DONE = "translated"
 WIP = "в разработке"
+LICENSE = ('Текст перевода доступен на условиях <a href="https://creativecommons.org/licenses/by/4.0/deed.ru" '
+           'rel="license">Creative Commons Attribution 4.0 (CC BY 4.0)</a> — свободное копирование, '
+           'распространение и адаптация при указании авторов и ссылки на этот сайт.')
 
 
 def e(s):
@@ -172,6 +175,11 @@ THEME_BTN = ('<button class="theme" type="button" data-theme-toggle aria-label="
              'title="Светлая / тёмная тема"><span aria-hidden="true"></span></button>')
 
 
+def site_footer():
+    return ('<footer class="foot wrap">\n  <p>Раздел сайта <a href="%s">«Будущий Мир»</a></p>\n'
+            '  <p class="license">%s</p>\n</footer>\n' % (HUB, LICENSE))
+
+
 def foot(rel):
     return '<script src="%sassets/site.js"></script>\n</body>\n</html>\n' % rel
 
@@ -239,7 +247,7 @@ def render_index(data, cantos, first_line):
             o.append("      </ol>\n    </section>\n")
         o.append("  </section>\n")
     o.append("</nav>\n</main>\n\n")
-    o.append('<footer class="foot wrap">\n  <p>Раздел сайта <a href="%s">«Будущий Мир»</a></p>\n</footer>\n' % HUB)
+    o.append(site_footer())
     o.append(foot(""))
     return "".join(o)
 
@@ -322,7 +330,8 @@ def render_canto(data, cantos, i, texts):
     if c.get("compare"):
         links = ", ".join('<a href="%s" rel="noopener">%s</a>' % (e(x["url"]), e(x["label"])) for x in c["compare"])
         o.append("  <p>Для сравнения — другие русские переводы этой песни: %s.</p>\n" % links)
-    o.append("</aside>\n</main>\n")
+    o.append("</aside>\n</main>\n\n")
+    o.append(site_footer())
     o.append(foot(rel))
     return "".join(o), n_verses
 
