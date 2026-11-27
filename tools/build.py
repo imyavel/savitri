@@ -56,6 +56,12 @@ def parse_md(path):
     if len(idx) < 4:
         fail("%s: слишком мало строк" % path.name)
     h1, h2, last = idx[0], idx[1], idx[-1]
+    # название может занимать несколько строк подряд (до пустой строки)
+    title_lines = []
+    while h2 < len(lines) and lines[h2].strip():
+        title_lines.append(lines[h2].strip())
+        h2 += 1
+    h2 -= 1
     stanzas, cur = [], []
     for i in range(h2 + 1, last):
         raw = lines[i]
@@ -67,7 +73,7 @@ def parse_md(path):
         cur.append((raw.strip(), raw.startswith("  ")))
     if cur:
         stanzas.append(cur)
-    return {"head": lines[h1].strip(), "title": lines[h2].strip(), "end": lines[last].strip(), "stanzas": stanzas}
+    return {"head": lines[h1].strip(), "title": " ".join(title_lines), "end": lines[last].strip(), "stanzas": stanzas}
 
 
 def canto_dir(c):
