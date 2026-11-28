@@ -1,6 +1,6 @@
 {
   "work": {"author": "Шри Ауробиндо", "title": "Савитри", "subtitle": "Легенда и символ", "edition": "первое издание: часть первая — 1950, части вторая и третья — 1951, Sri Aurobindo Ashram, Пондишери", "translator": "Fable 5.2 от Anthropic"},
-  "pdf": {"file": "pdf/savitri-ru.pdf", "source": "savitri_translations.pdf", "covers": "оба варианта, книга первая: песни 1–5; книга вторая: песни 1–3"},
+  "pdf": {"file": "pdf/savitri-ru.pdf", "source": "savitri_translations.pdf", "covers": "оба варианта, книга первая: песни 1–5; книга вторая: песни 1, 2, 3, 5"},
   "parts": [
     {"part": 1, "en": "Part One", "ru": "Часть первая", "year": "1950", "books": "Книги I–III"},
     {"part": 2, "en": "Part Two", "ru": "Часть вторая", "year": "1951", "books": "Книги IV–VIII"},
@@ -30,7 +30,7 @@
     {"part": 1, "book": 2, "canto": 2, "en": "The Kingdom of Subtle Matter", "ru": "Царство тонкой материи", "status": "translated", "files": {"white": "book2_canto2.md", "rhymed": "book2_canto2_rhymed.md"}, "compare": [{"label": "М. Г. Дмитриев", "url": "https://sri-aurobindo.co.in/workings/sa/2829/0007.htm"}, {"label": "Л. Ованесбеков (второй перевод)", "url": "https://integral-yoga.narod.ru/Sri_Aurobindo/Savitri_erO-2/Savitri.Book-02.Canto-02.erO-2.htm"}]},
     {"part": 1, "book": 2, "canto": 3, "en": "The Glory and Fall of Life", "ru": "Слава и падение жизни", "status": "translated", "files": {"white": "book2_canto3.md", "rhymed": "book2_canto3_rhymed.md"}, "compare": [{"label": "М. Г. Дмитриев", "url": "https://sri-aurobindo.co.in/workings/sa/2829/0008.htm"}, {"label": "Л. Ованесбеков (второй перевод)", "url": "https://integral-yoga.narod.ru/Sri_Aurobindo/Savitri_erO-2/Savitri.Book-02.Canto-03.erO-2.htm"}]},
     {"part": 1, "book": 2, "canto": 4, "en": "The Kingdoms of the Little Life", "ru": "Царства малой жизни", "ru_preliminary": true, "status": "in_progress", "files": null},
-    {"part": 1, "book": 2, "canto": 5, "en": "The Godheads of the Little Life", "ru": "Божества малой жизни", "ru_preliminary": true, "status": "in_progress", "files": null},
+    {"part": 1, "book": 2, "canto": 5, "en": "The Godheads of the Little Life", "ru": "Божества малой жизни", "status": "translated", "files": {"white": "book2_canto5.md", "rhymed": "book2_canto5_rhymed.md"}, "compare": [{"label": "М. Г. Дмитриев", "url": "https://sri-aurobindo.co.in/workings/sa/2829/0010.htm"}, {"label": "Л. Ованесбеков (второй перевод)", "url": "https://integral-yoga.narod.ru/Sri_Aurobindo/Savitri_erO-2/Savitri.Book-02.Canto-05.erO-2.htm"}]},
     {"part": 1, "book": 2, "canto": 6, "en": "The Kingdoms and Godheads of the Greater Life", "ru": "Царства и божества большей жизни", "ru_preliminary": true, "status": "in_progress", "files": null},
     {"part": 1, "book": 2, "canto": 7, "en": "The Descent into Night", "ru": "Нисхождение в Ночь", "ru_preliminary": true, "status": "in_progress", "files": null},
     {"part": 1, "book": 2, "canto": 8, "en": "The World of Falsehood, the Mother of Evil and the Sons of Darkness", "ru": "Мир Лжи, Матерь Зла и Сыны Тьмы", "ru_preliminary": true, "status": "in_progress", "files": null},
