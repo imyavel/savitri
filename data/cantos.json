@@ -1,6 +1,6 @@
 {
   "work": {"author": "Шри Ауробиндо", "title": "Савитри", "subtitle": "Легенда и символ", "edition": "первое издание: часть первая — 1950, части вторая и третья — 1951, Sri Aurobindo Ashram, Пондишери", "translator": "Fable 5.2 от Anthropic"},
-  "pdf": {"file": "pdf/savitri-ru.pdf", "source": "savitri_translations.pdf", "covers": "оба варианта, книга первая: песни 1–5; книга вторая: песни 1–11"},
+  "pdf": {"file": "pdf/savitri-ru.pdf", "source": "savitri_translations.pdf", "covers": "оба варианта, книга первая: песни 1–5; книга вторая: песни 1–12"},
   "parts": [
     {"part": 1, "en": "Part One", "ru": "Часть первая", "year": "1950", "books": "Книги I–III"},
     {"part": 2, "en": "Part Two", "ru": "Часть вторая", "year": "1951", "books": "Книги IV–VIII"},
@@ -37,7 +37,7 @@
     {"part": 1, "book": 2, "canto": 9, "en": "The Paradise of the Life-Gods", "ru": "Рай богов жизни", "status": "translated", "files": {"white": "book2_canto9.md", "rhymed": "book2_canto9_rhymed.md"}, "compare": [{"label": "М. Г. Дмитриев", "url": "https://sri-aurobindo.co.in/workings/sa/2829/0014.htm"}, {"label": "Л. Ованесбеков (второй перевод)", "url": "https://integral-yoga.narod.ru/Sri_Aurobindo/Savitri_erO-2/Savitri.Book-02.Canto-09.erO-2.htm"}]},
     {"part": 1, "book": 2, "canto": 10, "en": "The Kingdoms and Godheads of the Little Mind", "ru": "Царства и божества малого ума", "status": "translated", "files": {"white": "book2_canto10.md", "rhymed": "book2_canto10_rhymed.md"}, "compare": [{"label": "М. Г. Дмитриев", "url": "https://sri-aurobindo.co.in/workings/sa/2829/0015.htm"}, {"label": "Л. Ованесбеков (второй перевод)", "url": "https://integral-yoga.narod.ru/Sri_Aurobindo/Savitri_erO-2/Savitri.Book-02.Canto-10.erO-2.htm"}]},
     {"part": 1, "book": 2, "canto": 11, "en": "The Kingdoms and Godheads of the Greater Mind", "ru": "Царства и божества великого ума", "status": "translated", "files": {"white": "book2_canto11.md", "rhymed": "book2_canto11_rhymed.md"}, "compare": [{"label": "М. Г. Дмитриев", "url": "https://sri-aurobindo.co.in/workings/sa/2829/0016.htm"}, {"label": "Л. Ованесбеков (второй перевод)", "url": "https://integral-yoga.narod.ru/Sri_Aurobindo/Savitri_erO-2/Savitri.Book-02.Canto-11.erO-2.htm"}]},
-    {"part": 1, "book": 2, "canto": 12, "en": "The Heavens of the Ideal", "ru": "Небеса Идеала", "ru_preliminary": true, "status": "in_progress", "files": null},
+    {"part": 1, "book": 2, "canto": 12, "en": "The Heavens of the Ideal", "ru": "Небеса идеала", "status": "translated", "files": {"white": "book2_canto12.md", "rhymed": "book2_canto12_rhymed.md"}, "compare": [{"label": "М. Г. Дмитриев", "url": "https://sri-aurobindo.co.in/workings/sa/2829/0017.htm"}, {"label": "Л. Ованесбеков (второй перевод)", "url": "https://integral-yoga.narod.ru/Sri_Aurobindo/Savitri_erO-2/Savitri.Book-02.Canto-12.erO-2.htm"}]},
     {"part": 1, "book": 2, "canto": 13, "en": "In the Self of Mind", "ru": "В самости Ума", "ru_preliminary": true, "status": "in_progress", "files": null},
     {"part": 1, "book": 2, "canto": 14, "en": "The World-Soul", "ru": "Душа мира", "ru_preliminary": true, "status": "in_progress", "files": null},
     {"part": 1, "book": 2, "canto": 15, "en": "The Kingdoms of the Greater Knowledge", "ru": "Царства большего знания", "ru_preliminary": true, "status": "in_progress", "files": null},
