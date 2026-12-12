@@ -1,6 +1,6 @@
 {
   "work": {"author": "Шри Ауробиндо", "title": "Савитри", "subtitle": "Легенда и символ", "edition": "первое издание: часть первая — 1950, части вторая и третья — 1951, Sri Aurobindo Ashram, Пондишери", "translator": "Fable 5.2 от Anthropic"},
-  "pdf": {"file": "pdf/savitri-ru.pdf", "source": "savitri_translations.pdf", "covers": "оба варианта, книга первая: песни 1–5; книга вторая: песни 1–15"},
+  "pdf": {"file": "pdf/savitri-ru.pdf", "source": "savitri_translations.pdf", "covers": "оба варианта, книга первая: песни 1–5; книга вторая: песни 1–15; книга третья: песнь 1"},
   "parts": [
     {"part": 1, "en": "Part One", "ru": "Часть первая", "year": "1950", "books": "Книги I–III"},
     {"part": 2, "en": "Part Two", "ru": "Часть вторая", "year": "1951", "books": "Книги IV–VIII"},
@@ -41,7 +41,7 @@
     {"part": 1, "book": 2, "canto": 13, "en": "In the Self of Mind", "ru": "В самости ума", "status": "translated", "files": {"white": "book2_canto13.md", "rhymed": "book2_canto13_rhymed.md"}, "compare": [{"label": "М. Г. Дмитриев", "url": "https://sri-aurobindo.co.in/workings/sa/2829/0018.htm"}, {"label": "Л. Ованесбеков (второй перевод)", "url": "https://integral-yoga.narod.ru/Sri_Aurobindo/Savitri_erO-2/Savitri.Book-02.Canto-13.erO-2.htm"}]},
     {"part": 1, "book": 2, "canto": 14, "en": "The World-Soul", "ru": "Мировая душа", "status": "translated", "files": {"white": "book2_canto14.md", "rhymed": "book2_canto14_rhymed.md"}, "compare": [{"label": "М. Г. Дмитриев", "url": "https://sri-aurobindo.co.in/workings/sa/2829/0019.htm"}, {"label": "Л. Ованесбеков (второй перевод)", "url": "https://integral-yoga.narod.ru/Sri_Aurobindo/Savitri_erO-2/Savitri.Book-02.Canto-14.erO-2.htm"}]},
     {"part": 1, "book": 2, "canto": 15, "en": "The Kingdoms of the Greater Knowledge", "ru": "Царства великого знания", "status": "translated", "files": {"white": "book2_canto15.md", "rhymed": "book2_canto15_rhymed.md"}, "compare": [{"label": "М. Г. Дмитриев", "url": "https://sri-aurobindo.co.in/workings/sa/2829/0020.htm"}, {"label": "Л. Ованесбеков (второй перевод)", "url": "https://integral-yoga.narod.ru/Sri_Aurobindo/Savitri_erO-2/Savitri.Book-02.Canto-15.erO-2.htm"}]},
-    {"part": 1, "book": 3, "canto": 1, "en": "The Pursuit of the Unknowable", "ru": "В погоне за Непознаваемым", "ru_preliminary": true, "status": "in_progress", "files": null},
+    {"part": 1, "book": 3, "canto": 1, "en": "The Pursuit of the Unknowable", "ru": "Погоня за непознаваемым", "status": "translated", "files": {"white": "book3_canto1.md", "rhymed": "book3_canto1_rhymed.md"}, "compare": [{"label": "М. Г. Дмитриев", "url": "https://sri-aurobindo.co.in/workings/sa/2829/0021.htm"}, {"label": "Л. Ованесбеков (второй перевод)", "url": "https://integral-yoga.narod.ru/Sri_Aurobindo/Savitri_erO-2/Savitri.Book-03.Canto-01.erO-2.htm"}]},
     {"part": 1, "book": 3, "canto": 2, "en": "The Adoration of the Divine Mother", "ru": "Поклонение Божественной Матери", "ru_preliminary": true, "status": "in_progress", "files": null},
     {"part": 1, "book": 3, "canto": 3, "en": "The House of the Spirit and the New Creation", "ru": "Дом Духа и новое творение", "ru_preliminary": true, "status": "in_progress", "files": null},
     {"part": 1, "book": 3, "canto": 4, "en": "The Vision and the Boon", "ru": "Видение и дар", "ru_preliminary": true, "status": "in_progress", "files": null},
