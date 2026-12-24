@@ -8,7 +8,8 @@
 (поле pdf.source) под постоянным именем pdf.file.
 
 Формат md-файла песни (тот же, что у сборщика PDF): первые две непустые строки — заголовок («ПЕСНЬ ПЕРВАЯ» и
-название), последняя непустая — концовка, остальные — стихи; пустая строка — разрыв между частями песни, два
+название), последняя непустая — концовка, если начинается с «КОНЕЦ» (у части песней в издании её нет: тогда это
+последний стих), остальные — стихи; пустая строка — разрыв между частями песни, два
 пробела в начале строки — абзацный отступ. Оба варианта песни обязаны совпадать по числу стихов и по местам
 разрывов: строка N одного варианта стоит на странице напротив строки N другого.
 
@@ -66,8 +67,9 @@ def parse_md(path):
         title_lines.append(lines[h2].strip())
         h2 += 1
     h2 -= 1
+    end = lines[last].strip() if lines[last].startswith("КОНЕЦ") else ""
     stanzas, cur = [], []
-    for i in range(h2 + 1, last):
+    for i in range(h2 + 1, last if end else last + 1):
         raw = lines[i]
         if not raw.strip():
             if cur:
@@ -77,7 +79,7 @@ def parse_md(path):
         cur.append((raw.strip(), raw.startswith("  ")))
     if cur:
         stanzas.append(cur)
-    return {"head": lines[h1].strip(), "title": " ".join(title_lines), "end": lines[last].strip(), "stanzas": stanzas}
+    return {"head": lines[h1].strip(), "title": " ".join(title_lines), "end": end, "stanzas": stanzas}
 
 
 def canto_dir(c):
@@ -324,8 +326,10 @@ def render_canto(data, cantos, i, texts):
                      '<span class="w%s">%s</span><span class="r%s">%s</span></p>\n'
                      % (cls, n, n, n, n, " i" if iw else "", e(lw), " i" if ir else "", e(lr)))
         o.append("  </div>\n")
-    o.append('  <p class="v fin"><span class="n"></span><span class="w">%s</span><span class="r">%s</span></p>\n'
-             '</article>\n\n' % (e(tw["end"]), e(tr["end"])))
+    if tw["end"]:
+        o.append('  <p class="v fin"><span class="n"></span><span class="w">%s</span><span class="r">%s</span></p>\n'
+                 % (e(tw["end"]), e(tr["end"])))
+    o.append('</article>\n\n')
 
     prev_c = cantos[i - 1] if i > 0 else None
     next_c = cantos[i + 1] if i + 1 < len(cantos) else None
@@ -387,6 +391,8 @@ def main():
         if shape_w != shape_r:
             fail("книга %d, песнь %d: варианты расходятся по стихам или разрывам: %s против %s"
                  % (c["book"], c["canto"], shape_w, shape_r))
+        if bool(w["end"]) != bool(r["end"]):
+            fail("книга %d, песнь %d: концовка есть только у одного варианта" % (c["book"], c["canto"]))
         for key, t in zip(("white", "rhymed"), ru_titles(c)):
             if t.upper() != texts[key]["title"].upper():
                 fail("книга %d, песнь %d: название «%s» в cantos.json не совпадает с заголовком «%s» в %s"
