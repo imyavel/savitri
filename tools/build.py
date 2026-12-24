@@ -287,9 +287,10 @@ def render_canto(data, cantos, i, texts):
     name_w, name_r = ru_titles(c)
     head_w = tw["head"].capitalize()
     plain = title_plain(c)
-    title = "%s. %s — Савитри, %s | Шри Ауробиндо" % (head_w, plain, book["ru_num"].lower())
+    head_t = head_w.rstrip("*¹²")   # знак сноски издания — только в заголовке страницы, не в title и описании
+    title = "%s. %s — Савитри, %s | Шри Ауробиндо" % (head_t, plain, book["ru_num"].lower())
     desc = ("Шри Ауробиндо, «Савитри». %s, %s «%s»: построчный русский перевод по тексту первого издания в двух "
-            "вариантах — белым стихом и умеренно рифмованный." % (book["ru_num"], head_w.lower(), plain))
+            "вариантах — белым стихом и умеренно рифмованный." % (book["ru_num"], head_t.lower(), plain))
     url = SITE + canto_dir(c)
     o = [head(title, desc, url, rel, "article")]
     o.append('<body class="canto">\n<header class="bar">\n'
@@ -328,7 +329,7 @@ def render_canto(data, cantos, i, texts):
         o.append("  </div>\n")
     if c.get("foot"):   # сноска первого издания: {"white": "* …", "rhymed": "* …"}
         o.append('  <p class="v fnote"><span class="n"></span><span class="w">%s</span><span class="r">%s</span></p>\n'
-                 % (e(c["foot"]["white"]), e(c["foot"]["rhymed"])))
+                 % tuple(e(c["foot"][k]).replace("\n", "<br>") for k in ("white", "rhymed")))
     if tw["end"]:
         o.append('  <p class="v fin"><span class="n"></span><span class="w">%s</span><span class="r">%s</span></p>\n'
                  % (e(tw["end"]), e(tr["end"])))
