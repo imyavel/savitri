@@ -157,6 +157,7 @@ a:hover{text-decoration-thickness:2px}
 .v:target{background:var(--mark); box-shadow:0 0 0 .3rem var(--mark)}
 .v:target .n{color:var(--accent)}
 .v.first .w::first-letter, .v.first .r::first-letter{color:var(--accent); font-weight:500}
+.v.fnote{margin-top:2rem; font-size:.85em; color:var(--muted)}
 .v.fin{margin-top:2.4rem; font-family:var(--sans); font-size:.72rem; letter-spacing:.2em; color:var(--muted)}
 .v.fin .w, .v.fin .r{padding-left:0; text-indent:0}
 .colhead{display:none}

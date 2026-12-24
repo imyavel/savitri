@@ -228,7 +228,7 @@ def render_index(data, cantos, first_line):
   </dl>
 """)
     if pdf.get("file"):
-        o.append('  <p class="pdf"><a href="%s">Скачать PDF</a> <span>— оба варианта, %s</span></p>\n'
+        o.append('  <p class="pdf"><a href="%s">Скачать PDF</a> <span>— %s</span></p>\n'
                  % (e(pdf["file"]), e(pdf.get("covers", ""))))
     o.append("</section>\n\n")
 
@@ -326,6 +326,9 @@ def render_canto(data, cantos, i, texts):
                      '<span class="w%s">%s</span><span class="r%s">%s</span></p>\n'
                      % (cls, n, n, n, n, " i" if iw else "", e(lw), " i" if ir else "", e(lr)))
         o.append("  </div>\n")
+    if c.get("foot"):   # сноска первого издания: {"white": "* …", "rhymed": "* …"}
+        o.append('  <p class="v fnote"><span class="n"></span><span class="w">%s</span><span class="r">%s</span></p>\n'
+                 % (e(c["foot"]["white"]), e(c["foot"]["rhymed"])))
     if tw["end"]:
         o.append('  <p class="v fin"><span class="n"></span><span class="w">%s</span><span class="r">%s</span></p>\n'
                  % (e(tw["end"]), e(tr["end"])))
@@ -340,7 +343,7 @@ def render_canto(data, cantos, i, texts):
              % (n_verses, plural(n_verses, "стих", "стиха", "стихов")))
     pdf = data.get("pdf") or {}
     if pdf.get("file"):
-        o.append('  <p><a href="%s%s">PDF</a> — оба варианта, %s.</p>\n' % (rel, e(pdf["file"]), e(pdf["covers"])))
+        o.append('  <p><a href="%s%s">PDF</a> — %s.</p>\n' % (rel, e(pdf["file"]), e(pdf["covers"])))
     if c.get("compare"):
         links = ", ".join('<a href="%s" rel="noopener">%s</a>' % (e(x["url"]), e(x["label"])) for x in c["compare"])
         o.append("  <p>Для сравнения — другие русские переводы этой песни: %s.</p>\n" % links)
