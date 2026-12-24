@@ -14,6 +14,7 @@
 
 Только стандартная библиотека Python 3.
 """
+import hashlib
 import html
 import json
 import shutil
@@ -137,6 +138,12 @@ THEME_BOOT = ("<script>(function(){try{var d=document.documentElement,t=localSto
               "</script>")
 
 
+def asset(rel, name):
+    """Адрес файла оформления с меткой его содержимого: после правки браузер не возьмёт старый из кеша."""
+    data = (ROOT / "assets" / name).read_bytes().replace(b"\r\n", b"\n")
+    return "%sassets/%s?v=%s" % (rel, name, hashlib.sha1(data).hexdigest()[:8])
+
+
 def head(title, desc, url, rel, og_type="website"):
     return """<!DOCTYPE html>
 <html lang="ru" data-mode="auto">
@@ -166,9 +173,10 @@ def head(title, desc, url, rel, og_type="website"):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{fonts}">
-<link rel="stylesheet" href="{rel}assets/site.css">
+<link rel="stylesheet" href="{css}">
 </head>
-""".format(t=e(title), d=e(desc), u=e(url), rel=rel, ot=og_type, site=SITE, boot=THEME_BOOT, fonts=e(FONTS))
+""".format(t=e(title), d=e(desc), u=e(url), rel=rel, ot=og_type, site=SITE, boot=THEME_BOOT, fonts=e(FONTS),
+           css=asset(rel, "site.css"))
 
 
 THEME_BTN = ('<button class="theme" type="button" data-theme-toggle aria-label="Сменить тему: светлая или тёмная" '
@@ -181,7 +189,7 @@ def site_footer():
 
 
 def foot(rel):
-    return '<script src="%sassets/site.js"></script>\n</body>\n</html>\n' % rel
+    return '<script src="%s"></script>\n</body>\n</html>\n' % asset(rel, "site.js")
 
 
 # ---------------------------------------------------------------- главная
@@ -304,13 +312,15 @@ def render_canto(data, cantos, i, texts):
 
     o.append('<article class="poem">\n  <div class="colhead" aria-hidden="true"><span></span>'
              '<span class="w">%s</span><span class="r">%s</span></div>\n' % (VARIANTS[0][2], VARIANTS[1][2]))
+    # номер стиха — в data-n, на экран его выводит site.css (::before): в тексте страницы номера нет, чтобы
+    # программа чтения вслух не читала «1… 2… 3…» перед стихами
     n = 0
     for sw, sr in zip(tw["stanzas"], tr["stanzas"]):
         o.append('  <div class="stanza">\n')
         for (lw, iw), (lr, ir) in zip(sw, sr):
             n += 1
             cls = "v" + (" m" if n % 5 == 0 else "") + (" first" if n == 1 else "")
-            o.append('    <p class="%s" id="v%d"><a class="n" href="#v%d" aria-label="Стих %d">%d</a>'
+            o.append('    <p class="%s" id="v%d"><a class="n" href="#v%d" aria-label="Стих %d" data-n="%d"></a>'
                      '<span class="w%s">%s</span><span class="r%s">%s</span></p>\n'
                      % (cls, n, n, n, n, " i" if iw else "", e(lw), " i" if ir else "", e(lr)))
         o.append("  </div>\n")

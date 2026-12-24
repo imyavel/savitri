@@ -152,6 +152,7 @@ a:hover{text-decoration-thickness:2px}
   grid-column:1; text-align:right; font-family:var(--sans); font-size:.68rem; font-variant-numeric:tabular-nums;
   color:var(--muted); text-decoration:none; opacity:0; user-select:none; transition:opacity .12s;
 }
+.v .n[data-n]::before{content:attr(data-n)}
 .v.m .n, .v:hover .n, .v:target .n, .v .n:focus-visible{opacity:1}
 .v:target{background:var(--mark); box-shadow:0 0 0 .3rem var(--mark)}
 .v:target .n{color:var(--accent)}
