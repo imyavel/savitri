@@ -1,6 +1,6 @@
 {
   "work": {"author": "Шри Ауробиндо", "title": "Савитри", "subtitle": "Легенда и символ", "edition": "первое издание: часть первая — 1950, части вторая и третья — 1951, Sri Aurobindo Ashram, Пондишери", "translator": "Fable 5.2 от Anthropic"},
-  "pdf": {"file": "pdf/savitri-ru.pdf", "source": "savitri_translations.pdf", "covers": "оба варианта, книга первая: песни 1–5; книга вторая: песни 1–15; книга третья: песни 1–4; книга четвёртая: песни 1–2"},
+  "pdf": {"file": "pdf/savitri-ru.pdf", "source": "savitri_translations.pdf", "covers": "оба варианта, книга первая: песни 1–5; книга вторая: песни 1–15; книга третья: песни 1–4; книга четвёртая: песни 1–3"},
   "parts": [
     {"part": 1, "en": "Part One", "ru": "Часть первая", "year": "1950", "books": "Книги I–III"},
     {"part": 2, "en": "Part Two", "ru": "Часть вторая", "year": "1951", "books": "Книги IV–VIII"},
@@ -47,7 +47,7 @@
     {"part": 1, "book": 3, "canto": 4, "en": "The Vision and the Boon", "ru": "Видение и дар", "status": "translated", "files": {"white": "book3_canto4.md", "rhymed": "book3_canto4_rhymed.md"}, "compare": [{"label": "М. Г. Дмитриев", "url": "https://sri-aurobindo.co.in/workings/sa/2829/0024.htm"}, {"label": "Л. Ованесбеков (второй перевод)", "url": "https://integral-yoga.narod.ru/Sri_Aurobindo/Savitri_erO-2/Savitri.Book-03.Canto-04.erO-2.htm"}]},
     {"part": 2, "book": 4, "canto": 1, "en": "The Birth and Childhood of the Flame", "ru": "Рождение и детство Пламени", "status": "translated", "files": {"white": "book4_canto1.md", "rhymed": "book4_canto1_rhymed.md"}, "compare": [{"label": "М. Г. Дмитриев", "url": "https://sri-aurobindo.co.in/workings/sa/2829/0025.htm"}, {"label": "Л. Ованесбеков (второй перевод)", "url": "https://integral-yoga.narod.ru/Sri_Aurobindo/Savitri_erO-2/Savitri.Book-04.Canto-01.erO-2.htm"}]},
     {"part": 2, "book": 4, "canto": 2, "en": "The Growth of the Flame", "ru": "Рост Пламени", "status": "translated", "files": {"white": "book4_canto2.md", "rhymed": "book4_canto2_rhymed.md"}, "compare": [{"label": "М. Г. Дмитриев", "url": "https://sri-aurobindo.co.in/workings/sa/2829/0026.htm"}, {"label": "Л. Ованесбеков (второй перевод)", "url": "https://integral-yoga.narod.ru/Sri_Aurobindo/Savitri_erO-2/Savitri.Book-04.Canto-02.erO-2.htm"}]},
-    {"part": 2, "book": 4, "canto": 3, "en": "The Call to the Quest", "ru": "Зов к поиску", "ru_preliminary": true, "status": "in_progress", "files": null},
+    {"part": 2, "book": 4, "canto": 3, "en": "The Call to the Quest", "ru": {"white": "Зов к поиску", "rhymed": "Зов к исканию"}, "status": "translated", "files": {"white": "book4_canto3.md", "rhymed": "book4_canto3_rhymed.md"}, "compare": [{"label": "М. Г. Дмитриев", "url": "https://sri-aurobindo.co.in/workings/sa/2829/0027.htm"}, {"label": "Л. Ованесбеков (второй перевод)", "url": "https://integral-yoga.narod.ru/Sri_Aurobindo/Savitri_erO-2/Savitri.Book-04.Canto-03.erO-2.htm"}]},
     {"part": 2, "book": 4, "canto": 4, "en": "The Quest", "ru": "Поиск", "ru_preliminary": true, "status": "in_progress", "files": null},
     {"part": 2, "book": 5, "canto": 1, "en": "The Destined Meeting-Place", "ru": "Предназначенное место встречи", "ru_preliminary": true, "status": "in_progress", "files": null},
     {"part": 2, "book": 5, "canto": 2, "en": "Satyavan", "ru": "Сатьяван", "ru_preliminary": true, "status": "in_progress", "files": null},
